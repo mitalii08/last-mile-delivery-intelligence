@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+
+# DuckDB
+*.duckdb
+
+# Data files
+data/*.csv
+
+# Environment
+.env
+*.env
+
+# dbt
+delivery_dbt/target/
+delivery_dbt/logs/
+delivery_dbt/.user.yml
+
+# Docker
+.docker/
+
+# VS Code
+.vscode/
